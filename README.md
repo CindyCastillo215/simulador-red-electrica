@@ -2,7 +2,7 @@
 
 Simulador web interactivo desarrollado con HTML5, CSS3, JavaScript y gráficos vectoriales SVG para explorar la distribución de potencia eléctrica ($P = V \times I$) en una ciudad ante distintos escenarios cotidianos y de emergencia.
 
-> **Demo en vivo:** (https://cindycastillo215.github.io/red-electrica-didactica/)
+> **Demo en vivo:** (https://cindycastillo215.github.io/simulador-red-electrica)
 
 ## Funcionalidades
 
