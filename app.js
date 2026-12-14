@@ -224,13 +224,13 @@
   function treeSvg() {
     const x = 0, y = 0, K = '#1d2a33';
     const eyes = `<circle cx="${x - 10}" cy="${y - 4}" r="3.5" fill="${K}"/><circle cx="${x + 10}" cy="${y - 4}" r="3.5" fill="${K}"/>`;
-    const brows = `<path d="M${x - 16} ${y - 13} l9 3 M${x + 16} ${y - 13} l-9 3" stroke="${K}" stroke-width="2.5" stroke-linecap="round"/>`;
+    const brows = `<path d="M ${x - 16},${y - 13} l 9,3 M ${x + 16},${y - 13} l -9,3" stroke="${K}" stroke-width="2.5" stroke-linecap="round"/>`;
     const faces = [
-      `<path d="M${x - 12} ${y + 5} Q${x} ${y + 20}${x + 12} ${y + 5}Z" fill="${K}"/><circle cx="${x - 18}" cy="${y + 5}" r="4" fill="#ff8787" opacity=".7"/><circle cx="${x + 18}" cy="${y + 5}" r="4" fill="#ff8787" opacity=".7"/>`,
-      `<path d="M${x - 10} ${y + 7} Q${x} ${y + 15}${x + 10} ${y + 7}" fill="none" stroke="${K}" stroke-width="3" stroke-linecap="round"/>`,
-      `<path d="M${x - 9} ${y + 10} H${x + 9}" stroke="${K}" stroke-width="3" stroke-linecap="round"/>`,
-      `${brows}<path d="M${x - 10}${y + 14} Q${x}${y + 6} ${x + 10}${y + 14}" fill="none" stroke="${K}" stroke-width="3" stroke-linecap="round"/>`,
-      `${brows}<path d="M${x - 12} ${y + 17} Q${x} ${y + 3}${x + 12} ${y + 17}" fill="none" stroke="${K}" stroke-width="3.5" stroke-linecap="round"/><path d="M${x - 13}${y + 1} q-3 7 0 9 q3 -2 0 -9z M${x + 13}${y + 1} q-3 7 0 9 q3 -2 0 -9z" fill="#4dabf7"/>`,
+      `<path d="M ${x - 12},${y + 5} Q ${x},${y + 20} ${x + 12},${y + 5} Z" fill="${K}"/><circle cx="${x - 18}" cy="${y + 5}" r="4" fill="#ff8787" opacity=".7"/><circle cx="${x + 18}" cy="${y + 5}" r="4" fill="#ff8787" opacity=".7"/>`,
+      `<path d="M ${x - 10},${y + 7} Q ${x},${y + 15} ${x + 10},${y + 7}" fill="none" stroke="${K}" stroke-width="3" stroke-linecap="round"/>`,
+      `<path d="M ${x - 9},${y + 10} H ${x + 9}" stroke="${K}" stroke-width="3" stroke-linecap="round"/>`,
+      `${brows}<path d="M ${x - 10},${y + 14} Q ${x},${y + 6} ${x + 10},${y + 14}" fill="none" stroke="${K}" stroke-width="3" stroke-linecap="round"/>`,
+      `${brows}<path d="M ${x - 12},${y + 17} Q ${x},${y + 3} ${x + 12},${y + 17}" fill="none" stroke="${K}" stroke-width="3.5" stroke-linecap="round"/><path d="M ${x - 13},${y + 1} q -3,7 0,9 q 3,-2 0,-9 z M ${x + 13},${y + 1} q -3,7 0,9 q 3,-2 0,-9 z" fill="#4dabf7"/>`,
     ];
     return `<g aria-hidden="true">
       <g transform="translate(-190,262) scale(1.9)">
